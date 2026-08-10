@@ -1,0 +1,160 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Weather App CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Weather Card -->
+    <main class="weather-app">
+
+        <!-- Search Section -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Search city..."
+                autocomplete="off"
+            >
+
+            <button type="button">
+                Search
+            </button>
+
+        </div>
+
+
+        <!-- Current Weather -->
+        <section class="weather">
+
+            <!-- Weather Icon -->
+            <div class="weather-icon">
+                🌤️
+            </div>
+
+
+            <!-- Temperature -->
+            <div class="temperature">
+                --°C
+            </div>
+
+
+            <!-- City -->
+            <div class="city">
+                Search for a city
+            </div>
+
+
+            <!-- Weather Description -->
+            <div class="description">
+                Get current weather information
+            </div>
+
+        </section>
+
+
+        <!-- Weather Details -->
+        <section class="details">
+
+            <!-- Humidity -->
+            <div class="detail-box">
+
+                <span>💧 Humidity</span>
+
+                <strong id="humidity">
+                    --%
+                </strong>
+
+            </div>
+
+
+            <!-- Wind Speed -->
+            <div class="detail-box">
+
+                <span>💨 Wind Speed</span>
+
+                <strong id="wind">
+                    -- km/h
+                </strong>
+
+            </div>
+
+
+            <!-- Temperature -->
+            <div class="detail-box">
+
+                <span>🌡️ Temperature</span>
+
+                <strong id="temp">
+                    --°C
+                </strong>
+
+            </div>
+
+
+            <!-- Weather Condition -->
+            <div class="detail-box">
+
+                <span>☁️ Condition</span>
+
+                <strong id="condition">
+                    --
+                </strong>
+
+            </div>
+
+        </section>
+
+
+        <!-- Forecast Section -->
+        <section class="forecast">
+
+            <h2 class="forecast-title">
+                5-Day Forecast
+            </h2>
+
+
+            <!-- Forecast cards will be created by JavaScript -->
+            <div class="forecast-container">
+
+                <!-- Forecast items appear here -->
+
+            </div>
+
+        </section>
+
+
+        <!-- Error / Status Message -->
+        <div class="message" id="message"></div>
+
+    </main>
+
+
+    <!-- Weather App JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
+
